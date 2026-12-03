@@ -2,14 +2,48 @@
 name = "aoc"
 version = "0.0.1"
 description = "CLI helper for Advent of code."
-dependencies = ["black", "isort", "requests", "fire", "typer"]
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4",
+    "fire",
+    "matplotlib",
+    "networkx",
+    "numpy",
+    "pylint",
+    "python-dotenv",
+    "requests",
+    "schemdraw",
+    "scipy",
+    "sympy",
+    "tqdm",
+    "typer",
+]
 
-[build-system]
-requires = ["setuptools>=45"]
-build-backend = "setuptools.build_meta"
+[dependency-groups]
+dev = ["pytest", "ruff"]
 
 [project.scripts]
 aoc = "cli:main"
 
-[tool.isort]
-profile = "black"
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = [
+    "aoc_utils",
+    "cli",
+    "download",
+    "get_stars",
+    "prepare",
+    "run_solution",
+    "submit",
+    "utils",
+]
+
+[tool.uv]
+package = true
+
+[tool.ruff.lint]
+extend-select = ["I"]

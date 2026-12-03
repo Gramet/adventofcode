@@ -1,8 +1,9 @@
 import heapq
 import re
 from collections import defaultdict
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable, NamedTuple
+from typing import NamedTuple
 
 import numpy as np
 
@@ -291,3 +292,10 @@ def range_intersect(r1_start, r1_end, r2_start, r2_end):
     """Compute range interesect between r1 and r2"""
     intersect = (max(r1_start, r2_start), min(r1_end, r2_end))
     return intersect
+
+
+def multiply_list(lst: list[int]) -> int:
+    result = 1
+    for num in lst:
+        result *= num
+    return result

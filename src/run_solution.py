@@ -2,6 +2,7 @@
 Take as input the day, part and year (defaults to 2022)
 """
 
+import sys
 from subprocess import call
 
 import fire
@@ -9,7 +10,7 @@ import fire
 
 def run_solution(day: int, year: int) -> None:
     """Run solution.py for given day"""
-    call(["python", f"{year}/day{day}/solution.py"])
+    call([sys.executable, f"{year}/day{day}/solution.py"])
 
 
 if __name__ == "__main__":
