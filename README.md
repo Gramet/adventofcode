@@ -15,7 +15,7 @@ My solution for Advent of Code problems
 [![](https://img.shields.io/badge/2023-50%20stars-239323)](./2023)
 [![](https://img.shields.io/badge/2024-50%20stars-239323)](./2024)
 [![](https://img.shields.io/badge/2025-24%20stars-626a1e)](./2025)
-[![](https://img.shields.io/badge/2026-8%20stars-9d441a)](./2026)
+[![](https://img.shields.io/badge/2026-10%20stars-944a1b)](./2026)
 <!-- end-year-badge -->
 
 # Install
